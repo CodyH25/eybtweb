@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>EYBT - Elite Youth Baseball Training</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+
+<style>
+
+:root{
+
+  --black:#0b0b0b;
+
+  --green:#0f3d1e;
+
+  --green2:#1f6b35;
+
+  --gold:#d4af37;
+
+  --white:#ffffff;
+
+  --gray:#bdbdbd;
+
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+
+  font-family:Inter,sans-serif;
+
+  background:var(--black);
+
+  color:var(--white);
+
+  overflow-x:hidden;
+
+}
+
+/* HEADER */
+
+header{
+
+  display:flex;
+
+  justify-content:space-between;
+
+  align-items:center;
+
+  padding:18px 40px;
+
+  background:rgba(0,0,0,0.7);
+
+  border-bottom:1px solid #222;
+
+  position:fixed;
+
+  width:100%;
+
+  top:0;
+
+  z-index:100;
+
+}
+
+.logo{
+
+  display:flex;
+
+  align-items:center;
+
+  gap:12px;
+
+  font-family:Oswald,sans-serif;
+
+  font-size:22px;
+
+  font-weight:700;
+
+  color:var(--gold);
+
+}
+
+.logo img{
+
+  width:42px;
+
+  height:42px;
+
+  border-radius:6px;
+
+}
+
+nav a{
+
+  color:var(--white);
+
+  margin-left:18px;
+
+  text-decoration:none;
+
+  font-size:13px;
+
+  letter-spacing:1px;
+
+}
+
+nav a:hover{color:var(--gold);}
+
+/* HERO */
+
+.hero{
+
+  height:100vh;
+
+  display:flex;
+
+  flex-direction:column;
+
+  justify-content:center;
+
+  align-items:center;
+
+  text-align:center;
+
+  padding:0 20px;
+
+  background:
+
+    radial-gradient(circle at top, rgba(31,107,53,0.4), transparent 60%),
+
+    radial-gradient(circle at bottom, rgba(212,175,55,0.2), transparent 60%);
+
+}
+
+.hero h1{
+
+  font-family:Oswald,sans-serif;
+
+  font-size:64px;
+
+  letter-spacing:2px;
+
+}
+
+.hero h1 span{color:var(--gold);}
+
+.hero p{
+
+  max-width:600px;
+
+  margin-top:16px;
+
+  color:var(--gray);
+
+  line-height:1.6;
+
+}
+
+.btn{
+
+  margin-top:28px;
+
+  background:var(--gold);
+
+  color:#000;
+
+  padding:14px 28px;
+
+  border:none;
+
+  font-weight:700;
+
+  cursor:pointer;
+
+  letter-spacing:1px;
+
+}
+
+.btn:hover{
+
+  background:#c49a2f;
+
+}
+
+/* SECTION */
+
+section{
+
+  padding:90px 20px;
+
+  max-width:1100px;
+
+  margin:auto;
+
+}
+
+.title{
+
+  font-family:Oswald;
+
+  font-size:36px;
+
+  margin-bottom:20px;
+
+  text-align:center;
+
+}
+
+.grid{
+
+  display:grid;
+
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+  gap:18px;
+
+}
+
+.card{
+
+  background:#111;
+
+  padding:22px;
+
+  border:1px solid #222;
+
+  border-radius:8px;
+
+}
+
+.card h3{
+
+  color:var(--gold);
+
+  margin-bottom:8px;
+
+}
+
+/* DONATIONS */
+
+.donate{
+
+  background:linear-gradient(135deg,#0f3d1e,#000);
+
+  border-top:1px solid #222;
+
+  border-bottom:1px solid #222;
+
+}
+
+.donate-box{
+
+  text-align:center;
+
+  padding:40px;
+
+  border:1px solid #333;
+
+  background:#0b0b0b;
+
+}
+
+.money{
+
+  margin-top:18px;
+
+  line-height:2;
+
+  color:var(--gray);
+
+}
+
+.money strong{
+
+  color:var(--gold);
+
+}
+
+/* FOOTER */
+
+footer{
+
+  text-align:center;
+
+  padding:30px;
+
+  font-size:12px;
+
+  color:#666;
+
+  border-top:1px solid #222;
+
+}
+
+.eybt-bg{
+
+  position:fixed;
+
+  font-size:120px;
+
+  opacity:0.03;
+
+  font-weight:900;
+
+  font-family:Oswald;
+
+  transform:rotate(-20deg);
+
+  top:20%;
+
+  left:10%;
+
+  pointer-events:none;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="eybt-bg">EYBT EYBT EYBT</div>
+
+<header>
+
+  <div class="logo">
+
+    <!-- REPLACE THIS WITH YOUR LOGO FILE -->
+
+    <img src="logo.png" alt="EYBT Logo">
+
+    EYBT
+
+  </div>
+
+  <nav>
+
+    <a href="#training">Training</a>
+
+    <a href="#about">About</a>
+
+    <a href="#donate">Donate</a>
+
+  </nav>
+
+</header>
+
+<!-- HERO -->
+
+<div class="hero">
+
+  <h1>ELITE YOUTH <span>BASEBALL TRAINING</span></h1>
+
+  <p>
+
+    Pitching, catching, hitting, and fielding training led by Cody & Jaxon.
+
+    Built to develop real players and real confidence on the field.
+
+  </p>
+
+  <button class="btn" onclick="document.getElementById('donate').scrollIntoView({behavior:'smooth'})">
+
+    SUPPORT EYBT
+
+  </button>
+
+</div>
+
+<!-- TRAINING -->
+
+<section id="training">
+
+  <div class="title">Training Programs</div>
+
+  <div class="grid">
+
+    <div class="card"><h3>Pitching</h3><p>Mechanics, velocity, control, and confidence on the mound with Cody.</p></div>
+
+    <div class="card"><h3>Catching</h3><p>Framing, blocking, throwing, and leadership behind the plate with Jaxon.</p></div>
+
+    <div class="card"><h3>Hitting</h3><p>Bat speed, timing, and approach training with Cody & Jaxon.</p></div>
+
+    <div class="card"><h3>Fielding</h3><p>Footwork, reactions, and game IQ development.</p></div>
+
+  </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+  <div class="title">About EYBT</div>
+
+  <p style="text-align:center;color:#aaa;max-width:700px;margin:auto;line-height:1.7">
+
+    EYBT (Elite Youth Baseball Training) is focused on helping young athletes in Longview, TX build
+
+    real baseball skills, discipline, and confidence through hands-on coaching and repetition-based training.
+
+  </p>
+
+</section>
+
+<!-- DONATIONS -->
+
+<section id="donate" class="donate">
+
+  <div class="title">Support EYBT</div>
+
+  <div class="donate-box">
+
+    <p style="color:#aaa;max-width:700px;margin:auto;line-height:1.7">
+
+      Donations help us buy training supplies, equipment, and resources to help kids get better and grow in the game.
+
+    </p>
+
+    <div class="money">
+
+      <div><strong>Cash App:</strong> $Codyco2552</div>
+
+      <div><strong>Venmo:</strong> @codyco25</div>
+
+      <div><strong>PayPal:</strong> CodyHolder25</div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<footer>
+
+  © EYBT - Elite Youth Baseball Training | Longview, TX
+
+</footer>
+
+</body>
+
+</html>
